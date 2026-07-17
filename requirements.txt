@@ -1,0 +1,16 @@
+streamlit
+moviepy
+opencv-python
+ffmpeg-python
+numpy
+Pillow
+imageio
+imageio-ffmpeg
+pydub
+librosa
+soundfile
+gTTS
+edge-tts
+openai-whisper
+faster-whisper
+matplotlib
